@@ -22,14 +22,14 @@
 <h1>Privacy Policy</h1>
         <p class="date">Last updated: 27 December 2026</p>
         <p>
-          DropSauce (&quot;the app&quot;, &quot;we&quot;, &quot;us&quot;) is a free, open-source manga reader for Android.
+          DropSauce (&quot;the app&quot;, &quot;we&quot;, &quot;us&quot;) is a free, open-source reader for manga, webtoons and novels for Android.
           This Privacy Policy explains what data the app handles, with particular attention to
           Google user data accessed through the optional Google Drive sync feature.
         </p>
         <h2>1. Summary</h2>
         <ul>
           <li>DropSauce works fully offline and does not require an account to read or organize manga.</li>
-          <li>The app does not have any backend server. We do not collect, store, or transmit your data to ourselves or any third party.</li>
+          <li>DropSauce has no server of its own, and we do not collect or receive your data. The app connects directly to the services you use, listed in Section 2.1.</li>
           <li>Google Drive sync is optional and turned off until you choose to sign in with your Google account.</li>
           <li>When enabled, your library data is stored only in your own Google Drive, under your control.</li>
         </ul>
@@ -38,8 +38,17 @@
           The app stores your library locally on your device, including: saved (favourite) manga,
           categories, reading history and per-chapter reading progress, bookmarks, tracking
           information, reading statistics, and your app settings. This data stays on your device
-          unless you enable Google Drive sync.
+          unless you turn on Google Drive sync or use one of the services in Section 2.1.
         </p>
+        <h3>2.1 Services the app connects to</h3>
+        <ul>
+          <li><b>Sources and extension stores you add.</b> They receive the requests needed to load their pages, including your IP address, as they would from a browser.</li>
+          <li><b>Trackers, if you sign in to one.</b> It receives the titles you link and your reading progress, status and score.</li>
+          <li><b>Discord, if you turn on Rich Presence.</b> What you are reading is passed to the Discord app on your phone.</li>
+          <li><b>GitHub,</b> to check for app updates in the GitHub version.</li>
+          <li><b>Other features you turn on or use,</b> such as an image proxy, DNS over HTTPS or the dictionary, contact the service they rely on.</li>
+        </ul>
+        <p>Each service has its own privacy policy.</p>
         <h2>3. Google user data and the Drive sync feature</h2>
         <p>
           If you choose to enable sync, DropSauce uses Google Sign-In and the Google Drive API. The
@@ -55,19 +64,20 @@
         <h3>3.2 Google Drive access</h3>
         <p>DropSauce requests the following Google Drive permission scope:</p>
         <ul>
-          <li><code>https://www.googleapis.com/auth/drive.appdata</code> &mdash; to store a single private synchronization file in the hidden, application-specific data folder of your Google Drive.</li>
+          <li><code>https://www.googleapis.com/auth/drive.appdata</code> &mdash; to store private sync files in the hidden, application-specific data folder of your Google Drive: one for each of your devices, plus any custom covers you set.</li>
         </ul>
         <p>
           With this scope, the app can only access files it creates. It cannot read, view, or
-          modify any other files in your Google Drive. The synchronization file contains the library
+          modify any other files in your Google Drive. The sync files contain the library
           data described in Section 2 (favourites, categories, history, progress, bookmarks,
-          tracking, statistics, and settings), so that it can be synced to your other devices.
+          tracking, statistics, and settings), feed entries, the extension stores you added and
+          your custom covers, so that they can be synced to your other devices.
         </p>
         <h2>4. How the data is used</h2>
         <p>
           Google user data is used only to provide the sync feature you requested: reading your
-          synchronization file from your Drive, merging it with your device, and writing the updated
-          file back to your Drive. The data is transmitted directly between your device and
+          sync files from your Drive, merging them with your device, and writing the updated
+          files back to your Drive. The data is transmitted directly between your device and
           Google's servers using an encrypted connection. It is not processed on, or sent to, any
           server operated by the developer.
         </p>
@@ -92,9 +102,9 @@
         <p>Because your data lives only on your device and in your own Google Drive, you control it entirely:</p>
         <ul>
           <li>Sign out at any time from the app's sync settings.</li>
-          <li>Use the &quot;delete all synced data&quot; option in the app to remove the synchronization file from your Google Drive.</li>
+          <li>Use &quot;Delete all sync data&quot; in the app to remove every sync file from your Google Drive. A device that is still signed in uploads its data again the next time it syncs.</li>
           <li>Revoke the app's access at any time from your Google Account permissions page.</li>
-          <li>Uninstalling the app removes all locally stored data.</li>
+          <li>Uninstalling the app removes its data from your device, except downloads and backups saved in a folder you chose.</li>
         </ul>
         <h2>8. Children's privacy</h2>
         <p>DropSauce is not directed at children under the age of 13 and we do not knowingly collect personal information from children.</p>
