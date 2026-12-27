@@ -3,646 +3,255 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>DropSauce user guide</title>
-<meta name="description" content="How to set up DropSauce: sources, library, reader, downloads, backups, sync and trackers.">
+<title>DropSauce guide: setup, extensions, reading and backups</title>
+<meta name="description" content="How to set up DropSauce: open your own files, add extensions, move from Mihon or Kotatsu, change how it looks, back up, sync and fix common problems.">
 <link rel="canonical" href="https://drop-sauce.app/guide/">
 <meta name="theme-color" content="#111318">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" crossorigin href="/assets/style-CQ3Cd-27.css">
-  <link rel="stylesheet" crossorigin href="/assets/doc-KISOAeIu.css">
+  <script type="module" crossorigin src="/assets/index-BBKFxwc-.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/fold-MiQV8Pim.js">
+  <link rel="stylesheet" crossorigin href="/assets/style-CjdoB4Wu.css">
+  <link rel="stylesheet" crossorigin href="/assets/doc-DenWyiYI.css">
 </head>
 <body class="doc">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
-  <a class="brand" href="/" aria-label="DropSauce, home"><img src="/icon.svg" alt="" width="26" height="25"><span>DropSauce</span></a>
-  <nav class="top-links" aria-label="Pages"><a href="/guide/">Guide</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
+  <a class="brand" href="/" aria-label="DropSauce, home"><svg class="mark" viewBox="0 0 1135.2 1091.4" aria-hidden="true"><path d="M0,6.39L534.14,0l194.54,369.82-201.29,361.61-517.27,5.48L0,6.39ZM448.67,355.21l-170.92-180.8-21.37,366.17 192.29-185.37Z"/><path d="M518.66,1091.38l-27.45-283.16 208.18-8.17 22.88,106.19 83.5-4.54 9.15-88.94-317.99-83.5 29.74-357.59 568.5-11.8 40.04,313.11-209.33,11.8-35.46-132.51h-77.78l-6.86,120.71 316.85,84.41-27.45,331.27-576.51,2.72Z"/><path d="M8.83,768.55L450.45,755.28 486.46,1091.37 8.2,1075.59 8.83,768.55Z"/><path d="M586.74,0.01L727.19,326.4 1092.77,337.56 1112.46,0.21 586.74,0.01Z"/></svg><span>DropSauce</span></a>
+  <nav class="top-links" aria-label="Pages"><a href="/guide/" aria-current="page">Guide</a><a href="https://discord.gg/PTd2bYgz9m">Discord</a><a href="https://github.com/HuzaifaKhalid1311/DropSauce">GitHub</a></nav>
 </header>
-<div class="doc-in"><nav class="toc" aria-label="On this page"><a href="#getting-started">Getting started</a><a href="#sources">Sources & extensions</a><a href="#library">Library & favorites</a><a href="#categories">Categories</a><a href="#reader">Reader</a><a href="#downloads">Downloads & local files</a><a href="#backups">Backups & restore</a><a href="#sync">Google Drive sync</a><a href="#tracking">Tracking</a><a href="#applock">App lock</a><a href="#widgets">Widgets</a><a href="#migration">Migrating from other apps</a><a href="#updates">Updates & troubleshooting</a></nav>
+<div class="doc-in with-toc">
+<div class="doc-head">
+  <h1>Guide</h1>
+  <p class="lede">Start with a file or an extension. The rest can wait until you need it.</p>
+  <div class="starts"><a href="#files">Open a file</a><a href="#extensions">Add an extension</a><a href="#switch">Bring my library</a></div>
+</div>
+<nav class="toc" aria-label="On this page">
+  <a href="#install">Install</a><a href="#files">Your own files</a><a href="#extensions">Extensions</a><a href="#switch">Coming from another app</a><a href="#favorites">Favorites</a><a href="#updates">New chapters</a><a href="#manga">Reading manga</a><a href="#novels">Reading novels</a><a href="#look">Changing the look</a><a href="#downloads">Downloads</a><a href="#backup">Backup and sync</a><a href="#trackers">Trackers</a><a href="#privacy">Privacy</a><a href="#problems">Fixing problems</a>
+</nav>
 <main id="main">
-<!-- Page header -->
-        <div>
-          <h1>How to use DropSauce</h1>
-          <p class="lede">
-            Simple, plain-language explanations for every part of the app — from adding your first source to syncing your library between devices.
-          </p>
-        </div>
-        <!-- ── GETTING STARTED ───────────────────────────────────────── -->
-        <section id="getting-started" aria-labelledby="h2-getting-started">
-          <div>
-            <h2 id="h2-getting-started">Getting started</h2>
-          </div>
-          <div>
-            <h3>Installing the app</h3>
-            <p>DropSauce is not on the Play Store. You install it directly from GitHub Releases as an APK.</p>
-            <ol>
-              <li>
-                Go to the <a href="https://github.com/HuzaifaKhalid1311/DropSauce/releases/latest">latest release on GitHub</a> and tap <strong>Download APK</strong>.
-              </li>
-              <li>
-                When Android asks if you want to allow installs from unknown sources, tap <strong>Settings</strong> and enable it for your browser or file manager. This is a one-time step.
-              </li>
-              <li>
-                Return to the download and tap <strong>Install</strong>. The app will appear in your launcher.
-              </li>
-            </ol>
-            <aside><p>You do not need an account. DropSauce works fully offline from the moment it is installed.</p></aside>
-          </div>
-          <div>
-            <h3>First launch — choosing source languages</h3>
-            <p>The first time you open the app, a screen will appear asking which languages you want sources for. This filters the list of available sources down to just the ones relevant to you.</p>
-            <p>By default, the app selects the languages that match your Android system language. You can change this later from <strong>Settings → Sources</strong>.</p>
-            <aside><p>If you read manga in multiple languages, select all of them here. You can always hide individual sources you don't use.</p></aside>
-          </div>
-          <div>
-            <h3>The five main tabs</h3>
-            <p>The bottom navigation bar has five sections:</p>
-            <ul>
-              <li><strong>Favorites</strong> — Your saved manga, organized by category.</li>
-              <li><strong>History</strong> — Every manga you have opened, sorted by most recent.</li>
-              <li><strong>Explore</strong> — Browse and search across all your installed sources.</li>
-              <li><strong>Feed</strong> — New chapter notifications for manga in your favorites (requires the tracker to be on).</li>
-              <li><strong>Suggestions</strong> — Manga recommendations based on your library.</li>
-            </ul>
-          </div>
-        </section>
-        <!-- ── SOURCES & EXTENSIONS ──────────────────────────────────── -->
-        <section id="sources" aria-labelledby="h2-sources">
-          <div>
-            <h2 id="h2-sources">Sources & extensions</h2>
-          </div>
-          <div>
-            <h3>What are sources?</h3>
-            <p>DropSauce does not come with manga built in. It is a reader — you bring your own sources. A <em>source</em> is a website or service the app can fetch manga from. Sources come packaged as <em>extensions</em>, which you install through an extension repository.</p>
-            <aside><p>DropSauce does not host, distribute, or endorse any specific extension repositories. You are responsible for adding only repositories you trust.</p></aside>
-          </div>
-          <div>
-            <h3>Adding an extension repository</h3>
-            <p>Before you can install extensions, you need to point the app at a repository that lists them.</p>
-            <ol>
-              <li>
-                Open <strong>Settings → Extensions</strong>.
-              </li>
-              <li>
-                Tap the <strong>+</strong> button and paste the URL of the extension repository.
-              </li>
-              <li>
-                The app will download the repository index. You will see a list of available extensions.
-              </li>
-            </ol>
-          </div>
-          <div>
-            <h3>Installing an extension</h3>
-            <ol>
-              <li>
-                Go to <strong>Settings → Extensions</strong>.
-              </li>
-              <li>
-                Find the extension you want and tap <strong>Install</strong>.
-              </li>
-              <li>
-                Android will ask you to confirm the installation. Tap <strong>Install</strong>.
-              </li>
-              <li>
-                Once installed, the source shows up in <strong>Explore → Manage sources</strong>.
-              </li>
-            </ol>
-            <aside><p>Extensions are separate APKs signed by whoever runs the repository. Only install from repositories you trust.</p></aside>
-          </div>
-          <div>
-            <h3>Source-specific settings</h3>
-            <p>Many sources let you configure things like domain, login, or content filters. To find these:</p>
-            <ol>
-              <li>
-                Go to <strong>Settings → Extensions</strong>.
-              </li>
-              <li>
-                Find the installed source and tap the settings icon next to it.
-              </li>
-            </ol>
-          </div>
-          <div>
-            <h3>Managing which sources are visible</h3>
-            <p>You can pin, hide, or reorder sources in <strong>Explore → Manage sources</strong>. Pinned sources appear at the top of the Explore tab. Hidden sources disappear from browsing but are not uninstalled.</p>
-          </div>
-          <div>
-            <h3>Alternative sources for a manga</h3>
-            <p>If a manga is no longer available on its current source, or you just want to try a different one, DropSauce can find the same title on your other installed sources.</p>
-            <ol>
-              <li>
-                Open the manga details screen.
-              </li>
-              <li>
-                Tap the <strong>⋮ menu</strong> and select <strong>Find alternatives</strong>.
-              </li>
-              <li>
-                The app searches your other sources for a matching title. Tap one to switch.
-              </li>
-            </ol>
-          </div>
-        </section>
-        <!-- ── LIBRARY & FAVORITES ───────────────────────────────────── -->
-        <section id="library" aria-labelledby="h2-library">
-          <div>
-            <h2 id="h2-library">Library & favorites</h2>
-          </div>
-          <div>
-            <h3>Adding manga to your library</h3>
-            <p>Tapping the heart icon on any manga details page adds it to your favorites. From that point on, it appears in the <strong>Favorites</strong> tab and is tracked for new chapters.</p>
-          </div>
-          <div>
-            <h3>Viewing reading history</h3>
-            <p>The <strong>History</strong> tab shows every manga you have opened, in the order you last read them. This is your full reading log — it is not limited to favorites. You can clear individual entries or wipe the entire history from the <strong>⋮ menu</strong>.</p>
-          </div>
-          <div>
-            <h3>Bookmarks</h3>
-            <p>Bookmarks let you save specific pages inside a chapter. While reading, long-press on a page and tap <strong>Bookmark</strong>. To view all your bookmarks, go to the manga details page and tap the bookmark icon, or find the Bookmarks section under the manga's detail screen.</p>
-          </div>
-          <div>
-            <h3>Reading statistics</h3>
-            <p>DropSauce tracks how many chapters you have read, how many pages, and how much time you have spent reading. To view your stats, tap <strong>Statistics</strong> from the main screen menu or from your profile area.</p>
-          </div>
-          <div>
-            <h3>Update tracker (new chapter feed)</h3>
-            <p>The tracker checks your favorites for new chapters in the background. When new chapters are found, a notification appears and the <strong>Feed</strong> tab updates. You can adjust how often checks run in <strong>Settings → Tracker</strong>.</p>
-            <aside><p>Tracking only works for manga that are saved as favorites. History-only manga are not checked.</p></aside>
-          </div>
-          <div>
-            <h3>Manga suggestions</h3>
-            <p>The <strong>Suggestions</strong> tab recommends manga based on what is already in your library. The app looks at genres, authors, and tags from your favorites to find similar titles on your installed sources. These suggestions update automatically in the background.</p>
-          </div>
-        </section>
-        <!-- ── CATEGORIES ────────────────────────────────────────────── -->
-        <section id="categories" aria-labelledby="h2-categories">
-          <div>
-            <h2 id="h2-categories">Categories</h2>
-          </div>
-          <div>
-            <h3>What categories are for</h3>
-            <p>Categories let you group your favorites however you like — for example "Reading", "On hold", "Completed", or by genre. A manga can belong to more than one category.</p>
-          </div>
-          <div>
-            <h3>Creating a category</h3>
-            <ol>
-              <li>
-                Open the <strong>Favorites</strong> tab.
-              </li>
-              <li>
-                Tap the <strong>⋮ menu</strong> and select <strong>Manage categories</strong>.
-              </li>
-              <li>
-                Tap the <strong>+</strong> button and type a name for your new category.
-              </li>
-            </ol>
-          </div>
-          <div>
-            <h3>Adding manga to a category</h3>
-            <ol>
-              <li>
-                Open the details page for any manga in your favorites.
-              </li>
-              <li>
-                Tap the heart icon again (or the <strong>Categories</strong> chip below it).
-              </li>
-              <li>
-                A sheet appears with your categories. Select as many as you want and tap <strong>Save</strong>.
-              </li>
-            </ol>
-            <aside><p>You can also long-press a manga card in the Favorites tab and use the context menu to assign categories in bulk.</p></aside>
-          </div>
-          <div>
-            <h3>Filtering the Favorites tab by category</h3>
-            <p>In the Favorites tab, swipe the tab row at the top or tap a category name to filter the view to just that category. Tap <strong>All</strong> to return to the full list.</p>
-          </div>
-        </section>
-        <!-- ── READER ─────────────────────────────────────────────────── -->
-        <section id="reader" aria-labelledby="h2-reader">
-          <div>
-            <h2 id="h2-reader">Reader</h2>
-          </div>
-          <div>
-            <h3>Reading modes</h3>
-            <p>DropSauce supports several reading modes. You can set a default in <strong>Settings → Reader</strong>, or change it per-chapter from the reader's bottom sheet.</p>
-            <ul>
-              <li><strong>Standard (right to left)</strong> — Classic manga page layout. Tap or swipe right to go forward.</li>
-              <li><strong>Standard (left to right)</strong> — For webtoons and manhwa formatted as pages. Tap or swipe left to go forward.</li>
-              <li><strong>Webtoon (vertical scroll)</strong> — Continuous vertical scroll. Best for tall-strip webtoons.</li>
-              <li><strong>Reversed webtoon</strong> — Vertical scroll but pages are flipped, useful for some right-to-left webtoons.</li>
-            </ul>
-            <aside><p>If a chapter feels backwards, you probably have the wrong reading direction selected. Tap the center of the screen to open the reader controls and switch modes.</p></aside>
-          </div>
-          <div>
-            <h3>Opening the reader controls</h3>
-            <p>Tap the center of the screen. A top bar and bottom bar will appear with the chapter title, progress slider, chapter list, and the settings gear icon.</p>
-            <ul>
-              <li>The <strong>progress slider</strong> at the bottom lets you jump to any page.</li>
-              <li>The <strong>chapter list</strong> icon lets you jump to a different chapter.</li>
-              <li>The <strong>gear icon</strong> opens quick reader settings.</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Tap zones (navigation areas)</h3>
-            <p>By default, the left edge of the screen goes to the previous page and the right edge goes to the next page. You can customize exactly which parts of the screen do what in <strong>Settings → Reader → Tap grid</strong>.</p>
-          </div>
-          <div>
-            <h3>Zoom modes</h3>
-            <p>In <strong>Settings → Reader</strong>, the zoom setting controls how pages fill the screen:</p>
-            <ul>
-              <li><strong>Fit to screen</strong> — The whole page is visible at once.</li>
-              <li><strong>Fit to width</strong> — The page is as wide as the screen, you scroll vertically.</li>
-              <li><strong>Fit to height</strong> — The page is as tall as the screen, you scroll horizontally.</li>
-              <li><strong>Original size</strong> — The page is shown at its actual pixel size.</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Background color</h3>
-            <p>In <strong>Settings → Reader</strong>, you can set the background behind pages to black, white, or gray. Black works well at night; white suits day reading with white-background manga.</p>
-          </div>
-          <div>
-            <h3>Page turn animation</h3>
-            <p>In <strong>Settings → Reader</strong>, you can choose a page turn animation: none, slider, or the curved page-flip effect. Turning animation off gives the snappiest feel.</p>
-          </div>
-          <div>
-            <h3>Screen rotation</h3>
-            <p>The reader can lock to portrait or landscape independently of your system rotation. Tap the screen while reading, then tap the rotation icon in the top bar to cycle through: follow system → portrait → landscape.</p>
-          </div>
-          <div>
-            <h3>Saving a page as a bookmark</h3>
-            <p>Long-press any page while reading and tap <strong>Bookmark this page</strong>. You can find all bookmarks on the manga details screen.</p>
-          </div>
-        </section>
-        <!-- ── DOWNLOADS & LOCAL FILES ───────────────────────────────── -->
-        <section id="downloads" aria-labelledby="h2-downloads">
-          <div>
-            <h2 id="h2-downloads">Downloads & local files</h2>
-          </div>
-          <div>
-            <h3>Downloading chapters for offline reading</h3>
-            <p>Not all sources support downloads — it depends on whether the source extension allows it. When downloads are supported:</p>
-            <ol>
-              <li>
-                Open the manga details page.
-              </li>
-              <li>
-                Long-press a chapter (or tap the checkbox to select multiple chapters).
-              </li>
-              <li>
-                Tap the <strong>Download</strong> icon in the action bar that appears.
-              </li>
-            </ol>
-            <aside><p>Downloads run as a background service. You can keep reading other manga while chapters download. Check progress from the notification shade or the download queue in Settings.</p></aside>
-          </div>
-          <div>
-            <h3>Where downloads are stored</h3>
-            <p>By default, downloads go to the app's private storage. You can change the storage location to an SD card or another folder in <strong>Settings → Storage</strong>.</p>
-          </div>
-          <div>
-            <h3>Reading manga from local files (CBZ, ZIP, folder)</h3>
-            <p>If you have manga saved on your device as CBZ files, ZIP archives, or folders of images, DropSauce can read them without a source.</p>
-            <ol>
-              <li>
-                Go to <strong>Explore → Local storage</strong>.
-              </li>
-              <li>
-                Navigate to the folder containing your manga files and tap it.
-              </li>
-              <li>
-                The app will list found manga. Tap one to read it.
-              </li>
-            </ol>
-            <aside><p>Organize each manga as its own folder with chapter subfolders or numbered CBZ files. The app uses file and folder names to determine chapter order.</p></aside>
-          </div>
-          <div>
-            <h3>Importing PDF files</h3>
-            <p>DropSauce can convert PDF files into readable CBZ chapters when you point it at a local folder. The PDF import happens automatically when the app encounters a PDF inside a scanned local directory. No extra steps are needed — just include the PDF in your manga folder.</p>
-          </div>
-          <div>
-            <h3>Freeing up storage</h3>
-            <p>To delete downloaded chapters, go to the manga details page, long-press a downloaded chapter, and tap <strong>Delete download</strong>. To manage all downloads at once, go to <strong>Settings → Storage → Clear downloads</strong>.</p>
-          </div>
-        </section>
-        <!-- ── BACKUPS & RESTORE ──────────────────────────────────────── -->
-        <section id="backups" aria-labelledby="h2-backups">
-          <div>
-            <h2 id="h2-backups">Backups & restore</h2>
-          </div>
-          <div>
-            <h3>What a backup includes</h3>
-            <p>A DropSauce backup saves everything about your library state to a single file:</p>
-            <ul>
-              <li>Favorites and their categories</li>
-              <li>Reading history and per-chapter progress</li>
-              <li>Bookmarks</li>
-              <li>Reading statistics</li>
-              <li>App settings</li>
-            </ul>
-            <aside><p>Backups do <em>not</em> include downloaded manga files. Those stay in your storage folder.</p></aside>
-          </div>
-          <div>
-            <h3>Creating a backup</h3>
-            <ol>
-              <li>
-                Go to <strong>Settings → Data &amp; backup</strong>.
-              </li>
-              <li>
-                Tap <strong>Create backup</strong>.
-              </li>
-              <li>
-                Choose a location to save the backup file (your Downloads folder is a safe choice).
-              </li>
-            </ol>
-            <aside><p>Make a backup before doing anything risky like clearing app data or moving to a new phone. Keep the backup file somewhere outside the phone — cloud storage, a PC — so it survives a factory reset.</p></aside>
-          </div>
-          <div>
-            <h3>Restoring from a backup</h3>
-            <ol>
-              <li>
-                Go to <strong>Settings → Data &amp; backup</strong>.
-              </li>
-              <li>
-                Tap <strong>Restore backup</strong> and locate your backup file.
-              </li>
-              <li>
-                The app will merge the backup with your current data. You can choose to overwrite or merge.
-              </li>
-            </ol>
-          </div>
-          <div>
-            <h3>Restoring backups from Kotatsu or Mihon</h3>
-            <p>DropSauce can import backups created by the original <strong>Kotatsu</strong> app. This lets you move your library without starting over. Use the same <strong>Restore backup</strong> flow — Kotatsu backup files are auto-detected.</p>
-            <p>For <strong>Mihon</strong> (and Tachiyomi-compatible) backups, go to <strong>Settings → Data &amp; backup → Import from Mihon</strong>. The app will import favorites, history, categories, and reading progress.</p>
-            <aside><p>Source compatibility is not guaranteed when importing from another app. If a manga was on a source that DropSauce doesn't have installed, it will import the metadata but won't be able to load new chapters until you install a matching extension.</p></aside>
-          </div>
-        </section>
-        <!-- ── GOOGLE DRIVE SYNC ──────────────────────────────────────── -->
-        <section id="sync" aria-labelledby="h2-sync">
-          <div>
-            <h2 id="h2-sync">Google Drive sync</h2>
-          </div>
-          <div>
-            <h3>What sync does</h3>
-            <p>Google Drive sync keeps your library in step across multiple Android devices. When you read a chapter on one phone, the progress shows up on your tablet the next time it syncs. Everything synced goes into a hidden, private file inside your own Google Drive that only DropSauce can access.</p>
-            <aside><p>Sync is entirely optional. The app works perfectly without it. No Google account is required.</p></aside>
-          </div>
-          <div>
-            <h3>What gets synced</h3>
-            <ul>
-              <li>Favorites and categories</li>
-              <li>Reading history and chapter progress</li>
-              <li>Bookmarks</li>
-              <li>Tracking data</li>
-              <li>Reading statistics</li>
-              <li>App settings</li>
-              <li>Manga cover images (optional, can be disabled to save Drive space)</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Enabling sync</h3>
-            <ol>
-              <li>
-                Go to <strong>Settings → Sync</strong>.
-              </li>
-              <li>
-                Tap <strong>Sign in with Google</strong> and pick your account.
-              </li>
-              <li>
-                The app will ask for permission to access its own Drive data folder. Grant it.
-              </li>
-              <li>
-                Tap <strong>Sync now</strong> to do an immediate sync, or let it run on its automatic schedule.
-              </li>
-            </ol>
-          </div>
-          <div>
-            <h3>Setting up sync on a second device</h3>
-            <ol>
-              <li>
-                Install DropSauce on the second device.
-              </li>
-              <li>
-                Go to <strong>Settings → Sync</strong> and sign in with the <em>same</em> Google account.
-              </li>
-              <li>
-                Tap <strong>Sync now</strong>. The app will pull your library from Drive.
-              </li>
-            </ol>
-            <aside><p>Extensions are not synced. You need to install the same extensions on each device separately. The manga metadata will be there waiting — just add the matching source.</p></aside>
-          </div>
-          <div>
-            <h3>Deleting synced data</h3>
-            <p>In <strong>Settings → Sync</strong>, tap <strong>Delete all synced data</strong>. This removes the sync file from your Google Drive. Your local data on the device is untouched. You can sign out at any time from the same screen.</p>
-          </div>
-          <div>
-            <h3>How merge conflicts are handled</h3>
-            <p>If you read on two devices without syncing in between, the app merges both sets of progress when you next sync. Chapters marked as read on either device stay marked as read. No data is silently lost.</p>
-          </div>
-        </section>
-        <!-- ── TRACKING ───────────────────────────────────────────────── -->
-        <section id="tracking" aria-labelledby="h2-tracking">
-          <div>
-            <h2 id="h2-tracking">Tracking</h2>
-          </div>
-          <div>
-            <h3>What tracking does</h3>
-            <p>Tracking (also called scrobbling) automatically updates your manga list on external services as you read. For example, when you finish a chapter in DropSauce, it can mark that chapter as read on AniList or Shikimori so your list there stays accurate without you having to update it manually.</p>
-          </div>
-          <div>
-            <h3>Supported services</h3>
-            <p>DropSauce supports logging in to and syncing with multiple tracking services. Check <strong>Settings → Tracking</strong> for the current list of supported services.</p>
-          </div>
-          <div>
-            <h3>Setting up tracking</h3>
-            <ol>
-              <li>
-                Go to <strong>Settings → Tracking</strong>.
-              </li>
-              <li>
-                Tap the service you want to use and sign in with your account for that service.
-              </li>
-              <li>
-                Once signed in, go to the details page of any manga in your favorites.
-              </li>
-              <li>
-                Tap the tracking chip or the <strong>Track</strong> button and search for the matching entry on the service.
-              </li>
-              <li>
-                Select it and save. From now on, reading chapters in the app updates your score on the service automatically.
-              </li>
-            </ol>
-          </div>
-          <div>
-            <h3>Tracking is per-manga</h3>
-            <p>You link each manga individually to its entry on the tracking service. This is intentional — some manga have multiple versions or seasons, and automatic matching is often wrong. Linking manually means you always know exactly what is being tracked.</p>
-          </div>
-        </section>
-        <!-- ── APP LOCK ───────────────────────────────────────────────── -->
-        <section id="applock" aria-labelledby="h2-applock">
-          <div>
-            <h2 id="h2-applock">App lock</h2>
-          </div>
-          <div>
-            <h3>What app lock does</h3>
-            <p>App lock adds an authentication step when you open DropSauce. This can be your fingerprint, face unlock, or your device PIN/pattern — whatever your phone uses for biometrics or screen lock. It is useful if you share your device and want your library to stay private.</p>
-          </div>
-          <div>
-            <h3>Enabling app lock</h3>
-            <ol>
-              <li>
-                Go to <strong>Settings → Privacy &amp; security</strong>.
-              </li>
-              <li>
-                Toggle on <strong>App lock</strong>.
-              </li>
-              <li>
-                Choose whether to use biometrics, device credentials, or both. The system biometric prompt will appear to confirm setup.
-              </li>
-            </ol>
-            <aside><p>You must have a screen lock set up on your device for app lock to work. If your device has no PIN or biometric enrolled, Android will prompt you to set one first.</p></aside>
-          </div>
-          <div>
-            <h3>How long before it locks again</h3>
-            <p>In the same Privacy &amp; security settings screen, you can set how quickly the app locks after going to the background — immediately, after 30 seconds, or after a few minutes. This way a quick app switch doesn't force you to re-authenticate.</p>
-          </div>
-        </section>
-        <!-- ── WIDGETS ────────────────────────────────────────────────── -->
-        <section id="widgets" aria-labelledby="h2-widgets">
-          <div>
-            <h2 id="h2-widgets">Widgets</h2>
-          </div>
-          <div>
-            <h3>Available widgets</h3>
-            <p>DropSauce offers home screen widgets that let you jump back into reading without opening the app. Available widgets include:</p>
-            <ul>
-              <li><strong>Continue reading</strong> — Shows the manga you were reading last with a button to open the next chapter.</li>
-              <li><strong>Favorites</strong> — A grid or list of manga from your favorites that you can tap to open.</li>
-              <li><strong>Reading stats</strong> — A glanceable view of your reading statistics like chapters read this week.</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Adding a widget</h3>
-            <ol>
-              <li>
-                Long-press an empty area of your home screen.
-              </li>
-              <li>
-                Tap <strong>Widgets</strong> (varies by launcher).
-              </li>
-              <li>
-                Scroll to find DropSauce and drag the widget you want onto the home screen.
-              </li>
-            </ol>
-          </div>
-        </section>
-        <!-- ── MIGRATION ──────────────────────────────────────────────── -->
-        <section id="migration" aria-labelledby="h2-migration">
-          <div>
-            <h2 id="h2-migration">Migrating from other apps</h2>
-          </div>
-          <div>
-            <h3>Moving from Kotatsu</h3>
-            <p>If you were already using the original Kotatsu app, you can transfer your entire library to DropSauce in a few steps:</p>
-            <ol>
-              <li>
-                In the original Kotatsu app, go to <strong>Settings → Data</strong> and create a backup.
-              </li>
-              <li>
-                In DropSauce, go to <strong>Settings → Data &amp; backup → Restore backup</strong>.
-              </li>
-              <li>
-                Select the Kotatsu backup file. DropSauce will recognize it automatically and import everything.
-              </li>
-            </ol>
-          </div>
-          <div>
-            <h3>Moving from Mihon or Tachiyomi</h3>
-            <p>DropSauce has a dedicated import tool for Mihon/Tachiyomi-compatible backup files.</p>
-            <ol>
-              <li>
-                In Mihon, create a backup from <strong>Settings → Data and storage → Create backup</strong>.
-              </li>
-              <li>
-                In DropSauce, go to <strong>Settings → Data &amp; backup → Import from Mihon</strong>.
-              </li>
-              <li>
-                Select the <code>.tachibk</code> or <code>.proto.gz</code> backup file.
-              </li>
-              <li>
-                The app imports favorites, categories, history, and progress. Install the matching extensions to resume reading.
-              </li>
-            </ol>
-            <aside><p>Extensions from Mihon/Tachiyomi are not compatible with DropSauce. You need to find and install the equivalent extension from a DropSauce-compatible repository.</p></aside>
-          </div>
-        </section>
-        <!-- ── UPDATES & TROUBLESHOOTING ─────────────────────────────── -->
-        <section id="updates" aria-labelledby="h2-updates">
-          <div>
-            <h2 id="h2-updates">Updates & troubleshooting</h2>
-          </div>
-          <div>
-            <h3>Updating the app</h3>
-            <p>DropSauce can check for and install updates without leaving the app.</p>
-            <ol>
-              <li>
-                Go to <strong>Settings → About</strong>.
-              </li>
-              <li>
-                Tap <strong>Check for updates</strong>. If a new version is available, you will see a download button.
-              </li>
-              <li>
-                Tap <strong>Download &amp; install</strong>. The app downloads the new APK and prompts you to install it.
-              </li>
-            </ol>
-            <p>You can also download the latest APK manually from the <a href="https://github.com/HuzaifaKhalid1311/DropSauce/releases/latest">GitHub Releases page</a>.</p>
-          </div>
-          <div>
-            <h3>Updating extensions</h3>
-            <p>Source extensions update independently of the app. When a source breaks (common with web-scraped sources), check for an extension update first:</p>
-            <ol>
-              <li>
-                Go to <strong>Settings → Extensions</strong>.
-              </li>
-              <li>
-                If any extension has a pending update, an <strong>Update</strong> button appears next to it. Tap it.
-              </li>
-            </ol>
-          </div>
-          <div>
-            <h3>A source stopped working</h3>
-            <p>Sources break when the website they scrape changes its layout. The fix is usually an extension update. If no update is available yet, the source maintainer has likely been notified — check the extension repository's issue tracker.</p>
-            <aside><p>If a specific manga is unavailable on one source, use <strong>Find alternatives</strong> on the manga details page to look for the same title on your other installed sources.</p></aside>
-          </div>
-          <div>
-            <h3>Images not loading</h3>
-            <p>If images fail to load in the reader or on manga details screens:</p>
-            <ul>
-              <li>Check your internet connection.</li>
-              <li>Some sources require a VPN or are geo-restricted. A proxy setting is available in <strong>Settings → Network → Proxy</strong>.</li>
-              <li>Try clearing the image cache in <strong>Settings → Storage → Clear image cache</strong>.</li>
-              <li>Check if the extension needs an update.</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Progress not saving</h3>
-            <p>If your reading progress keeps resetting:</p>
-            <ul>
-              <li>Make sure you are not clearing app data or using a battery optimizer that kills the app's background service before it can save.</li>
-              <li>If you use sync, make sure a sync has happened recently on all devices.</li>
-              <li>Progress saves when you leave a chapter, not while reading mid-page.</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Getting help</h3>
-            <p>If something is not working and this guide didn't solve it:</p>
-            <ul>
-              <li>Join the <a href="https://discord.com/channels/1435615296202477581/1435650246163169382/1435651186140119091">Discord server</a> and describe your issue.</li>
-              <li>Open an issue on the <a href="https://github.com/HuzaifaKhalid1311/DropSauce/issues">GitHub Issues page</a>. Include your app version (found in Settings → About) and a description of what went wrong.</li>
-            </ul>
-          </div>
-        </section>
-        <!-- Bottom actions -->
+
+<section id="install">
+<h2>Install</h2>
+<p>There are two versions. Pick one and stay with it, because Android won't let one update the other.</p>
+<table>
+<thead><tr><th></th><th>GitHub</th><th>F-Droid</th></tr></thead>
+<tbody>
+<tr><th>Updates</th><td>By itself, on Wi-Fi while you're not using it</td><td>Through F-Droid</td></tr>
+<tr><th>Google Drive sync</th><td>Yes</td><td>No</td></tr>
+<tr><th>Real RAR and CBR files</th><td>Yes</td><td>No</td></tr>
+<tr><th>Google Play Services code</th><td>Used for Drive sync</td><td>None</td></tr>
+</tbody>
+</table>
+<p>For GitHub, open the <a href="https://github.com/HuzaifaKhalid1311/DropSauce/releases/latest">latest release</a> and download the file ending in <code>.apk</code>. Android asks once for permission to install apps from your browser. For F-Droid, use the <a href="https://f-droid.org/packages/org.haziffe.dropsauce/">DropSauce page</a>.</p>
+<p>The welcome screens let you choose colors, a download folder and a backup to restore. Everything there is optional and can be changed later.</p>
+</section>
+
+<section id="files">
+<h2>Open your own files</h2>
+<div class="shot"><div>
+<ol>
+<li>Open <b>Explore</b> and tap <b>Local storage</b>.</li>
+<li>Tap <b>+</b>.</li>
+<li>Choose <b>Single file</b> for a book or one manga file, or <b>Directory</b> for a folder.</li>
+</ol>
+<p>DropSauce reads CBZ, ZIP, EPUB, PDF and folders of images, and CBR in the GitHub version. Files are copied into its own folder, so you can delete the original afterwards.</p>
+<p>With <b>Directory</b>, the whole folder becomes one title. PDFs inside turn into chapters, EPUBs into volumes, and archives or subfolders into chapters. A Mihon downloads folder is split into its titles for you.</p>
+</div><img src="/media/way-import.webp" alt="Import dialog with Single file and Directory" width="900" height="909" loading="lazy"></div>
+<p>To read from a folder without copying anything, add it under <b class="path">Settings › Downloads › Local manga directories</b>. Android 11 and newer ask for access to all files.</p>
+<h3>Turn a PDF into a book</h3>
+<p>Open the PDF's page, tap the three dots and choose <b>Convert to EPUB</b>. The text then fits your screen and you can change the font. It needs Android 12 or newer with recent system updates, and a PDF with real text. Scans can't be converted, and pictures on pages that also have text are left out, so keep the PDF until you've checked the result.</p>
+</section>
+
+<section id="extensions">
+<h2>Add extensions</h2>
+<p>An extension teaches DropSauce to read one website. Extensions come from stores, which are lists that other people keep. DropSauce doesn't include or recommend any, so only add ones you trust.</p>
+<div class="shot"><div>
+<ol>
+<li>Go to <b class="path">Settings › Extensions › Extension stores</b>.</li>
+<li>Tap <b>+</b> and paste the store's link. It ends in <code>index.min.json</code> or <code>index.pb</code>.</li>
+<li>Go back, open <b>Manage Extensions</b> and pick the store's tab.</li>
+<li>Tap <b>Install</b> next to the ones you want. They show up in Explore.</li>
+</ol>
+<p>Mihon and Tsundoku extensions and LNReader plugins all work, and DropSauce can tell which kind a store has.</p>
+</div><div class="pics"><img src="/media/way-store.webp" alt="Add store dialog with a field for the store's link" width="900" height="474" loading="lazy"><img src="/media/manage.webp" alt="Manage Extensions, showing a store's extensions with Install buttons" width="900" height="1495" loading="lazy"></div></div>
+<h3>Skip Android's install prompts</h3>
+<p>Mihon and Tsundoku extensions are small apps, so Android normally asks before each install. Turn on <b class="path">Settings › Extensions › Sandbox extensions</b> to keep them inside DropSauce instead. LNReader plugins never need permission.</p>
+<h3>Tidy up Explore</h3>
+<ul>
+<li>Hold an extension to pin it, hide it, open its settings or put it on your home screen.</li>
+<li>Tap the three dots and choose <b>Filter by language</b> to hide languages you don't read.</li>
+<li>Adult extensions can be hidden under <b class="path">Settings › Extensions › Show extensions</b>.</li>
+</ul>
+</section>
+
+<section id="switch">
+<h2>Come from another app</h2>
+<h3>Mihon and Tachiyomi</h3>
+<div class="shot"><div>
+<ol>
+<li>Make a backup in Mihon.</li>
+<li>In DropSauce, go to <b class="path">Settings › Backup &amp; restore › Restore from Tachiyomi/Mihon</b> and pick the file.</li>
+<li>Install the extensions listed under <b>Recommended for your library</b>.</li>
+</ol>
+<p>Your library, categories, chapter lists, bookmarks, reading position and links to the trackers DropSauce supports come along. DropSauce keeps one position per title, so separate read marks on single chapters are lost.</p>
+<p>Downloads aren't part of the backup. Import Mihon's downloads folder as a <a href="#files">directory</a>.</p>
+</div><img src="/media/switch-mihon.webp" alt="Backup and restore settings" width="900" height="1267" loading="lazy"></div>
+<p>To go back, use <b>Export for Mihon</b> on the same page. It saves your favorites and progress. Titles without a matching Mihon extension are skipped.</p>
+<h3>Kotatsu</h3>
+<p>Use <b>Restore backup</b> on the same page. Kotatsu had its sources built in and DropSauce doesn't, so your titles are moved to matching Mihon extensions after the restore. If some stay behind, install the missing extensions and run <b>Migrate Kotatsu library</b>.</p>
+<h3>LNReader</h3>
+<p>Your plugins work, but LNReader backups can't be imported. Add the plugin store, install the plugins and add your novels again.</p>
+</section>
+
+<section id="favorites">
+<h2>Favorites</h2>
+<p>Tap <b>Add to</b> on a title and tick one or more categories. To change your categories, open the three dots in Favorites and choose <b>Manage categories</b>.</p>
+<ul>
+<li><b>Move a title:</b> hold it and drag it onto a category's tab. From All favorites, this adds it to the category instead.</li>
+<li><b>Change many at once:</b> hold one title, then tap the others.</li>
+<li><b>Add with one tap:</b> in Manage categories, tap the bolt and choose a default category.</li>
+<li><b>Hide a category's tab:</b> hold the tab and choose <b>Hide</b>.</li>
+<li><b>Can't decide:</b> <b>Random</b> in the three dots picks something you haven't finished from the tab you're on.</li>
+</ul>
+<h3>When a source stops working</h3>
+<p>Open the title, tap the three dots and choose <b>Alternatives</b>. Tap a result to check its chapters, then <b>Migrate</b> to move your categories, progress and tracker links to it. To move everything from one extension, use <b class="path">Settings › Extensions › Migrate extensions</b>.</p>
+</section>
+
+<section id="updates">
+<h2>New chapters</h2>
+<p>DropSauce checks your favorites about every 18 hours. New chapters appear in <b>Feed</b> and as a notification. Everything about it is under <b class="path">Settings › Chapter updates</b>:</p>
+<ul>
+<li>how often to check, or only when you ask</li>
+<li>which categories to check, and whether to include titles from your history</li>
+<li>which categories should download new chapters by themselves</li>
+<li>whether to skip titles that are finished, not started or have unread chapters</li>
+</ul>
+<p>To check right away, tap <b>Update</b> in Feed's three dots, or hold a category's tab to check only that one. In Feed, swipe left to mark something as read and right to remove it.</p>
+</section>
+
+<section id="manga">
+<h2>Reading manga</h2>
+<p>Tap the middle of the screen to show the controls. The three dots there hold the options for the title you're reading.</p>
+<table>
+<thead><tr><th>Mode</th><th>Use it for</th></tr></thead>
+<tbody>
+<tr><th>Standard</th><td>Pages that read left to right</td></tr>
+<tr><th>Right-to-left</th><td>Most Japanese manga</td></tr>
+<tr><th>Vertical</th><td>Single pages, turned up and down</td></tr>
+<tr><th>Webtoon</th><td>One long scroll</td></tr>
+</tbody>
+</table>
+<p>Webtoons are spotted automatically. If the guess is wrong, choose another mode and DropSauce remembers it for that title. The default for everything else is at the top of <b class="path">Settings › Reading</b>.</p>
+<h3>Small lettering</h3>
+<p>Hold a speech bubble to enlarge it. To go through a page bubble by bubble, turn on <b>Guided reading</b> in the reader's options. It's experimental, and doesn't work in webtoon mode or PDFs.</p>
+<h3>Page layout</h3>
+<p>These are all in <b class="path">Settings › Reading</b>:</p>
+<ul>
+<li><b>Crop pages</b> removes empty borders.</li>
+<li><b>Fit wide pages</b> splits a double page in two.</li>
+<li><b>Use two pages layout</b> shows two pages side by side when the phone is on its side.</li>
+<li><b>AI upscaling</b> sharpens low-quality pages on Android 13 and newer. It pauses in battery saver.</li>
+</ul>
+<h3>Jumping between chapters</h3>
+<p>If you open a chapter far from where you stopped, DropSauce asks what you want. <b>Just peek</b> keeps your place, and <b>Move progress here</b> changes it.</p>
+</section>
+
+<section id="novels">
+<h2>Reading novels</h2>
+<p>Open the reader's options. They have three tabs:</p>
+<ul>
+<li><b>Text</b> has the font, size and spacing. <b>Choose font</b> loads a font file of your own.</li>
+<li><b>Reading</b> switches between scrolling and pages, and sets margins and alignment.</li>
+<li><b>Tools</b> has automatic scroll, text to speech, page colors and bionic reading.</li>
+</ul>
+<h3>Listen</h3>
+<p>Turn on <b>Text to speech</b> in Tools. A small player appears. Press play, or tap the hand and then the sentence you want to start from. The gear next to Text to speech sets the voice, speed, pitch and a sleep timer.</p>
+<h3>Highlights</h3>
+<p>Select some text and choose <b>Highlight</b>. You'll find highlights with your bookmarks, in <b class="path">Explore › Bookmarks</b>.</p>
+</section>
+
+<section id="look">
+<h2>Changing the look</h2>
+<p>Most of it is in <b class="path">Settings › Appearance</b>.</p>
+<ul>
+<li><b>Colors:</b> 14 color schemes, or Dynamic to follow your wallpaper. The theme can be light, dark or fully black.</li>
+<li><b>Lists:</b> grid, covers only, compact or detailed. The three dots in Favorites and History have <b>Display options</b> for that page alone.</li>
+<li><b>Navigation bar:</b> up to six sections in any order. Labels, blur and the Continue button can be turned off.</li>
+<li><b>Title pages:</b> compact or centered, with or without the blurred cover behind them.</li>
+<li><b>Display size:</b> makes only DropSauce bigger or smaller.</li>
+<li><b>App icon:</b> four versions. The app closes when you change it.</li>
+</ul>
+<h3>Change what a title looks like</h3>
+<p>On its page, tap the three dots and choose <b>Edit</b>. You can set your own cover, name and description, or copy them from a tracker.</p>
+<div class="shot"><div>
+<h3>Reader buttons and tap zones</h3>
+<p><b class="path">Settings › Reading › Reader dock</b> decides which buttons sit under the page, and in what order.</p>
+<p><b class="path">Settings › Reading › Reader actions</b> splits the screen into nine areas. Each one can do something on a tap and something else on a long press. Long presses are off while <b>Speech bubble zoom</b> is on, so turn that off first if you want them.</p>
+</div><img src="/media/tile-taps.webp" alt="Reader actions, a three by three grid of tap areas" width="900" height="1636" loading="lazy"></div>
+</section>
+
+<section id="downloads">
+<h2>Downloads</h2>
+<p>Tap the download icon on a title's page and choose the whole title, the first few chapters or the next unread ones. For single chapters, hold them in the chapter list and tap <b>Save</b>.</p>
+<p>Follow the progress in <b class="path">Explore › Downloads</b>. Six titles download at once, two per extension. If one stops, it's usually waiting for a connection or for you to pass a check on the site. Tap <b>Solve</b> to do that.</p>
+<ul>
+<li><b class="path">Settings › Downloads › Downloads folder</b> chooses where files go. If you leave them in the app's own folder, Android deletes them when you uninstall.</li>
+<li>Manga is saved as CBZ and novels as EPUB, so other apps can open them.</li>
+<li>Chapters can be deleted after you've read them, under <b class="path">Settings › Storage &amp; network › Data removal</b>.</li>
+</ul>
+<p>Before a trip, tap <b>On device</b> above your favorites. It shows only what you can open offline.</p>
+</section>
+
+<section id="backup">
+<h2>Backup and sync</h2>
+<h3>Backup files</h3>
+<p><b class="path">Settings › Backup &amp; restore › Create data backup</b> saves your library, categories, history, bookmarks, tracker links, statistics and settings to one file. It doesn't include downloaded chapters, your own books, the extensions or your logins.</p>
+<p>Turn on <b>Periodic backups</b> and pick a folder to have it done for you, once a week unless you change it. Without a folder, nothing is saved.</p>
+<h3>Google Drive sync</h3>
+<p>This is only in the GitHub version. Sign in under <b class="path">Settings › Google sync</b>, on each device. Under <b>What to sync</b> you can leave things out. Your data goes into a hidden folder in your own Drive that only DropSauce can open.</p>
+<p>Files you imported, downloads, tracker logins and the app lock stay on each device. Extensions have to be installed on each one, but your stores sync.</p>
+<p>Signing out leaves the data in Drive. To remove it, tap <b>Delete all sync data</b>, then sign out on every device, because a device that's still signed in uploads its copy again.</p>
+</section>
+
+<section id="trackers">
+<h2>Trackers</h2>
+<p>DropSauce can update AniList, MyAnimeList, Kitsu, Shikimori, MangaBaka and Comick as you read. Sign in under <b class="path">Settings › Services › Tracking</b>.</p>
+<div class="shot"><div>
+<ul>
+<li><b>One title:</b> open it, tap the three dots, choose <b>Tracking</b> and pick the match.</li>
+<li><b>All of them:</b> go to <b class="path">Settings › Services › Link your library</b> and scan. Nothing changes on the tracker until you've looked through the matches and tapped <b>Link</b>.</li>
+</ul>
+<p>If a title is already on your list, the tracker's own status, score and progress are kept.</p>
+</div><img src="/media/tracking.webp" alt="Tracking window on a title, with matches from AniList" width="900" height="1052" loading="lazy"></div>
+</section>
+
+<section id="privacy">
+<h2>Privacy</h2>
+<ul>
+<li><b>Lock the app:</b> <b class="path">Settings › Appearance › Require unlock</b>. Use your fingerprint, face or screen lock, or set a separate PIN. It can lock at once or after up to five minutes.</li>
+<li><b>Read without a trace:</b> turn on <b>Incognito mode</b> in the three dots. Progress and history aren't saved while it's on.</li>
+<li><b>Hide screenshots:</b> by default they're blocked in incognito. <b>Screenshot policy</b> in Appearance changes that.</li>
+<li><b>Discord:</b> showing what you read is off until you turn it on in <b class="path">Settings › Services</b>. Turn on <b>Disable NSFW</b> there too if you want adult titles left out.</li>
+</ul>
+</section>
+
+<section id="problems">
+<h2>Fixing problems</h2>
+<div class="qa">
+<details><summary>A source won't load or asks me to prove I'm human<svg class="ic" viewBox="0 -960 960 960" aria-hidden="true"><path d="M469-358q-5-2-10-7L261-563q-9-9-8.5-21.5T262-606q9-9 21.5-9t21.5 9l175 176 176-176q9-9 21-8.5t21 9.5q9 9 9 21.5t-9 21.5L501-365q-5 5-10 7t-11 2q-6 0-11-2Z"/></svg></summary><p>Tap <b>Solve</b> and finish the check in the window that opens. If it keeps coming back, hold the extension in Explore, open its settings and use <b>Clear cookies</b>. If the site itself is down, wait for the extension to be updated or <a href="#favorites">move the title</a>.</p></details>
+<details><summary>New chapters show up late or not at all<svg class="ic" viewBox="0 -960 960 960" aria-hidden="true"><path d="M469-358q-5-2-10-7L261-563q-9-9-8.5-21.5T262-606q9-9 21.5-9t21.5 9l175 176 176-176q9-9 21-8.5t21 9.5q9 9 9 21.5t-9 21.5L501-365q-5 5-10 7t-11 2q-6 0-11-2Z"/></svg></summary><p>Android delays background work to save battery. Tap <b>Disable battery optimization</b> in <b class="path">Settings › Chapter updates</b>. If it isn't listed, it's already done. Check there too that the title's category is included.</p></details>
+<details><summary>Extensions ask to be updated every time<svg class="ic" viewBox="0 -960 960 960" aria-hidden="true"><path d="M469-358q-5-2-10-7L261-563q-9-9-8.5-21.5T262-606q9-9 21.5-9t21.5 9l175 176 176-176q9-9 21-8.5t21 9.5q9 9 9 21.5t-9 21.5L501-365q-5 5-10 7t-11 2q-6 0-11-2Z"/></svg></summary><p>DropSauce can update extensions silently on Android 12 and newer, if it installed them and is allowed to install apps. Turning on <b>Sandbox extensions</b> avoids the prompts on any version. On F-Droid, also turn on <b>Auto-update extensions</b>.</p></details>
+<details><summary>My progress isn't saved<svg class="ic" viewBox="0 -960 960 960" aria-hidden="true"><path d="M469-358q-5-2-10-7L261-563q-9-9-8.5-21.5T262-606q9-9 21.5-9t21.5 9l175 176 176-176q9-9 21-8.5t21 9.5q9 9 9 21.5t-9 21.5L501-365q-5 5-10 7t-11 2q-6 0-11-2Z"/></svg></summary><p>See if <b>Incognito mode</b> is on, or if you chose <b>Just peek</b> when opening the chapter.</p></details>
+<details><summary>Downloaded titles are missing<svg class="ic" viewBox="0 -960 960 960" aria-hidden="true"><path d="M469-358q-5-2-10-7L261-563q-9-9-8.5-21.5T262-606q9-9 21.5-9t21.5 9l175 176 176-176q9-9 21-8.5t21 9.5q9 9 9 21.5t-9 21.5L501-365q-5 5-10 7t-11 2q-6 0-11-2Z"/></svg></summary><p>Run <b>Rebuild Downloads Index</b> in <b class="path">Settings › Downloads</b>. If you moved the files, add their folder under <b>Local manga directories</b>.</p></details>
+<details><summary>Sites are blocked on my network<svg class="ic" viewBox="0 -960 960 960" aria-hidden="true"><path d="M469-358q-5-2-10-7L261-563q-9-9-8.5-21.5T262-606q9-9 21.5-9t21.5 9l175 176 176-176q9-9 21-8.5t21 9.5q9 9 9 21.5t-9 21.5L501-365q-5 5-10 7t-11 2q-6 0-11-2Z"/></svg></summary><p>Try <b>DNS over HTTPS</b> or a <b>Proxy</b> in <b class="path">Settings › Storage &amp; network</b>.</p></details>
+<details><summary>Links open in the browser instead of DropSauce<svg class="ic" viewBox="0 -960 960 960" aria-hidden="true"><path d="M469-358q-5-2-10-7L261-563q-9-9-8.5-21.5T262-606q9-9 21.5-9t21.5 9l175 176 176-176q9-9 21-8.5t21 9.5q9 9 9 21.5t-9 21.5L501-365q-5 5-10 7t-11 2q-6 0-11-2Z"/></svg></summary><p>You can paste a link into the search bar or share it to DropSauce. To open links with a tap, allow them in Android's settings for DropSauce, under <b>Open by default</b>. You need the extension for that site.</p></details>
+<details><summary>I want to report a bug<svg class="ic" viewBox="0 -960 960 960" aria-hidden="true"><path d="M469-358q-5-2-10-7L261-563q-9-9-8.5-21.5T262-606q9-9 21.5-9t21.5 9l175 176 176-176q9-9 21-8.5t21 9.5q9 9 9 21.5t-9 21.5L501-365q-5 5-10 7t-11 2q-6 0-11-2Z"/></svg></summary><p>In <b class="path">Settings › About</b>, turn on <b>Verbose logging</b>, make the problem happen again and tap <b>Export log</b>. Send the file with a short description on <a href="https://github.com/HuzaifaKhalid1311/DropSauce/issues">GitHub</a> or <a href="https://discord.gg/PTd2bYgz9m">Discord</a>.</p></details>
+</div>
+</section>
 </main></div>
 <footer>
-  <p>Questions? Open an issue on <a href="https://github.com/HuzaifaKhalid1311/DropSauce/issues">GitHub</a>.</p>
-  <nav aria-label="Footer"><a href="/">Home</a><a href="/guide/">Guide</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
+  <p>Something wrong or missing here? Tell us on <a href="https://github.com/HuzaifaKhalid1311/DropSauce/issues">GitHub</a> or <a href="https://discord.gg/PTd2bYgz9m">Discord</a>.</p>
+  <nav aria-label="Footer"><a href="/">Home</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
 </footer>
 </body>
 </html>
